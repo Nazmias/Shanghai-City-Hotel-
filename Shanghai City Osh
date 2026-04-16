@@ -1,0 +1,179 @@
+index.html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shanghai City Ош</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #f8f8f8;
+            color: #333;
+        }
+
+        header {
+            background: url('https://images.unsplash.com/photo-1555396273-367ea4eb4db5') center/cover no-repeat;
+            color: white;
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin: 0;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            color: #b30000;
+            margin-top: 30px;
+        }
+
+        .section {
+            margin-bottom: 35px;
+        }
+
+        .card {
+            background: white;
+            padding: 20px;
+            margin-top: 15px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.08);
+        }
+
+        .buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            background-color: #b30000;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            background-color: #800000;
+        }
+
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>SHANGHAI CITY</h1>
+    <p>Ресторан и отель в городе Ош</p>
+</header>
+
+<div class="container">
+
+    <div class="section">
+        <h2>О нас</h2>
+        <div class="card">
+            <p>
+                Shanghai City — это пространство уюта и спокойствия, где каждая деталь создана для комфортного отдыха.
+                Тёплая атмосфера и внимательное отношение делают пребывание по-настоящему расслабляющим.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Кухня</h2>
+        <div class="card">
+            <p>
+                Настоящее путешествие в мир китайских вкусов: ароматные блюда, лапша, супы и традиционные деликатесы.
+            </p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Премии</h2>
+        <div class="card">
+            <p>🏆 Премия 2ГИС 2018</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Проживание</h2>
+        <div class="card">
+            <p>💰 Цена от: 5500 сом</p>
+            <p>⭐ 4 звезды</p>
+            <p>🍳 Завтрак включён</p>
+            <p>🚬 Есть номера для курящих</p>
+            <p>🏨 85 номеров</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Дополнительно</h2>
+        <div class="card">
+            <p>📶 Wi-Fi для клиентов</p>
+            <p>🚻 Туалет</p>
+            <p>☕ Кафе</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Способы оплаты</h2>
+        <div class="card">
+            <p>💳 Оплата картой</p>
+            <p>💵 Наличный расчёт</p>
+            <p>📲 Перевод с карты</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Доступная среда</h2>
+        <div class="card">
+            <p>♿ Доступный вход для людей с инвалидностью</p>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2>Контакты</h2>
+        <div class="card">
+            <p><strong>Телефон:</strong> +996 779 019 999</p>
+            <p><strong>WhatsApp:</strong> +996 779 019 999</p>
+        </div>
+    </div>
+
+    <div class="buttons">
+        <a class="btn" href="tel:+996779019999">Позвонить</a>
+        <a class="btn" href="https://wa.me/996779019999" target="_blank">WhatsApp</a>
+        <a class="btn" href="https://share.google/TfyRStGYLhIvyMo2N" target="_blank">
+            Онлайн бронирование
+        </a>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 Shanghai City Ош</p>
+</footer>
+
+</body>
+</html>
